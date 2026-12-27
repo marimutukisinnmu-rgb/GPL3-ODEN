@@ -181,3 +181,21 @@ h1 span { color: var(--red); }
   .stat-number { font-size: 23px; }
   .council-summary .button { width: 100%; }
 }
+
+
+/* Consistent vector artwork for every ingredient card */
+.svg-definitions { position: absolute; width: 0; height: 0; overflow: hidden; }
+.ingredient-visual {
+  display: grid;
+  flex: 0 0 53px;
+  place-items: center;
+  width: 53px;
+  height: 53px;
+  border-radius: 16px;
+  background: #f3e6cb;
+}
+.ingredient-visual svg { display: block; width: 43px; height: 43px; overflow: visible; }
+.ingredient-card:nth-child(3n+1) .ingredient-visual { background: #edf0db; }
+.ingredient-card:nth-child(3n+2) .ingredient-visual { background: #f3e6cb; }
+.ingredient-card:nth-child(3n) .ingredient-visual { background: #e9e0d4; }
+.suggestion-card .ingredient-visual { background: var(--green); }
