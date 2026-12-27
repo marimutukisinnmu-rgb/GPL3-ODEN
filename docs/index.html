@@ -17,6 +17,7 @@
       </a>
       <nav aria-label="メインナビゲーション">
         <a href="#ingredients">具材図鑑</a>
+        <a href="#council">審議状況</a>
         <a href="#about">プロジェクト</a>
         <a href="#contribute">参加する</a>
         <a class="nav-button" href="https://github.com/marimutukisinnmu-rgb/GPL3-ODEN" target="_blank" rel="noreferrer">GitHub ↗</a>
@@ -88,6 +89,26 @@
           </div>
           <button class="button button-primary pick-button" id="pick-button" type="button">具材をランダム選択！ 🎲</button>
         </div>
+      </div>
+    </section>
+
+
+    <section class="section council-section" id="council">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">LIVE FROM GITHUB</p><h2>おでん評議会・審議状況</h2></div>
+          <p>GitHub Issuesから最新情報を取得。<br>具材の運命は評議会に委ねられる。</p>
+        </div>
+        <div class="council-summary">
+          <div class="council-stat"><span class="stat-number" id="issue-total">—</span><span>提出されたIssue</span></div>
+          <div class="council-stat"><span class="stat-number" id="issue-open">—</span><span>審議中</span></div>
+          <div class="council-stat"><span class="stat-number" id="issue-closed">—</span><span>判定済み</span></div>
+          <a class="button button-primary" href="https://github.com/marimutukisinnmu-rgb/GPL3-ODEN/issues/new" target="_blank" rel="noreferrer">新しい議題を提出 ↗</a>
+        </div>
+        <div id="issue-list" class="issue-list" aria-live="polite" aria-busy="true">
+          <div class="issue-loading"><span class="loading-pot">🍢</span><span>評議会の議事録を読み込み中……</span></div>
+        </div>
+        <p class="issue-footnote" id="issue-updated">GitHub Issuesから読み込みます。</p>
       </div>
     </section>
 
