@@ -54,6 +54,8 @@ h1 span { color: var(--red); }
 .pot-rim { position: absolute; left: -7%; top: -9%; width: 114%; height: 23%; border: 5px solid #fbf0dc; border-radius: 50%; background: linear-gradient(#fff7e9,#cdbb9c 80%,#9d886a); box-shadow: 0 8px 8px rgba(0,0,0,.15); z-index: 3; }
 .broth { position: absolute; left: 3%; top: -3%; width: 94%; height: 24%; border: 5px solid #f3d39b; border-radius: 50%; background: #d99a4f; z-index: 2; }
 .food { position: absolute; z-index: 4; display: grid; place-items: center; color: #fff1c9; text-shadow: 0 3px 2px rgba(0,0,0,.2); filter: drop-shadow(0 5px 2px rgba(0,0,0,.15)); font-weight: 900; }
+.food-medley { position: absolute; z-index: 4; left: 5%; top: 0%; width: 90%; height: 68%; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-auto-rows: 1fr; align-items: center; justify-items: center; padding: 12px 5px 0; box-sizing: border-box; }
+.food-medley span { display: grid; place-items: center; width: 100%; min-width: 0; font-size: clamp(20px, 3.1vw, 34px); line-height: 1; filter: drop-shadow(0 3px 2px rgba(0,0,0,.25)); text-shadow: 0 1px 2px rgba(0,0,0,.25); }
 .food-daikon { left: 16%; top: -5%; width: 53px; height: 48px; border: 7px solid #f7f0d8; border-radius: 48%; background: #e5dfc7; transform: rotate(-15deg); }
 .food-egg { left: 43%; top: -15%; font-size: 46px; transform: rotate(12deg); }
 .food-chikuwa { right: 13%; top: -4%; width: 54px; height: 43px; border: 12px solid #d99b59; border-radius: 50%; background: #f7dca9; transform: rotate(15deg); }
